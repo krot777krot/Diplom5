@@ -1,0 +1,64 @@
+@font-face {
+  font-family: "SegoePro-Bold";
+  src: url(../../assets/fonts/SegoePro-Bold.ttf);
+}
+header {
+  height: 90px;
+  background: -webkit-gradient(linear, left top, right top, from(rgb(16, 0, 159)), to(rgb(108, 108, 244)));
+  background: linear-gradient(to right, rgb(16, 0, 159), rgb(108, 108, 244));
+}
+header nav {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+}
+header nav section.logo {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+}
+header nav section.logo img {
+  height: 50px;
+  width: 50px;
+  margin-top: 15px;
+  margin-left: 40px;
+  border-radius: 50%;
+}
+header nav section.logo .nameCompany {
+  margin-top: 20px;
+  margin-left: 20px;
+  font-size: 30px;
+  font-family: "SegoePro-Bold";
+  color: rgb(250, 238, 238);
+}
+header nav section.profil {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  margin-right: 40px;
+}
+header nav section.profil button {
+  margin-top: 20px;
+  margin-right: 40px;
+  height: 55px;
+  width: 350px;
+  font-family: "SegoePro-Bold";
+  font-size: 26px;
+  color: rgb(234, 234, 234);
+  background: rgba(13, 43, 142, 0.98);
+  border: 3px solid rgb(97, 116, 168);
+  border-radius: 12px;
+}
+header nav section.profil button:hover {
+  background: rgba(36, 51, 99, 0.98);
+  border: 3px solid rgb(252, 252, 253);
+}
+header nav section.profil img.avatar {
+  margin-top: 20px;
+  height: 50px;
+  width: 50px;
+  border-radius: 50%;
+}/*# sourceMappingURL=glav.css.map */

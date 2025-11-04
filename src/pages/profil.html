@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="../styles/profil.css">
+</head>
+
+<body>
+  <header>
+    <nav>
+      <section class="logo">
+        <img src="../../assets/cringekasik.png" alt="">
+        <div class="nameCompany">sweety-pussy</div>
+      </section>
+      <section class="profil">
+        <button id="grofilBtn">вернуться на главную</button>
+        <img src="../../assets/img/avatar.jpg" alt="" class="avatar">
+      </section>
+    </nav>
+  </header>
+  <main>
+    <section class="left">
+      <h1>Ваши данные</h1>
+      <ul>
+        <li class="li1">Имя:</li>
+        <li class="li2">Email:</li>
+        <li class="li3">Дата регистрации:</li>
+      </ul>
+    </section>
+    <section class="center">
+      <img src="../../assets/img/avatar.jpg" alt="" class="avater">
+      <input type="file" id="fileInput" accept="image/*" style="display:none">
+      <input type="file" id="bgInput" accept="image/*" style="display:none">
+      <button id="changeBgBtn">Сменить фон</button>
+
+    </section>
+    <section class="right">
+      <div class="balance">баланс:<span class="balance_summ">0</span></div>
+      <button class="open-BtnOverlay">пополнить</button>
+    </section>
+  </main>
+  <footer>
+    <ul>
+      <li>о нас</li>
+      <li>сперма</li>
+      <li>я твою мать ебал</li>
+      <li>шлюха</li>
+      <li>Иисус</li>
+    </ul>
+  </footer>
+  <div class="overlay" id="overlay">
+    <div class="modal">
+      <span class="close-btn" id="closeModal">&times;</span> <!-- крестик -->
+      <input placeholder="номер карточки" type="text" class="bank-card">
+      <div class="data-card-global">
+        <input placeholder="cvv" type="text" class="cvv">
+        <input placeholder="data" type="text" class="data-card">
+      </div>
+      <input placeholder="сумма" type="text" class="summ-card">
+      <button id="OverlayBtn">подтвердить</button>
+
+    </div>
+  </div>
+</body>
+<script src="../js/profil.js"></script>
+
+</html>

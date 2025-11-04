@@ -1,0 +1,112 @@
+@font-face {
+    font-family: 'SegoePro-Bold';
+    src: url(../../assets/fonts/SegoePro-Bold.ttf);
+}
+body, html{
+    overflow: hidden;
+}
+.container{
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+}
+.container__fon{
+    position: absolute;
+    inset: 0;
+    width: 99%;
+    height: 100%;
+    object-fit: cover;
+    filter: blur(3px);
+    transform: scale(1.05);
+}
+.reg{
+    position: relative;
+    z-index: 1;
+    width: 400px;
+    height: 545px;
+    background: rgba(98, 128, 224, 0.98);
+    border-radius: 20px;
+    padding: 36px;
+    box-shadow: 5px 5px 5px blue;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin: 100px auto;
+    transition: height 150ms ease;
+}
+.reg__title{
+    font-size: 50px;
+    line-height: 1;
+    color: white;
+    margin-left: 45px;
+    font-family: 'SegoePro-Bold';
+}
+.reg__place{
+    display: block;
+    width: 100%;
+    height: 52px;
+    border-radius: 12px;
+    border: 3px solid #e6eef6;
+    background: #fbfdff;
+    padding: 12px 16px;
+    box-sizing: border-box;
+    font-size: 22px;
+    outline: none;
+    margin-top: 20px;
+}
+.input_hover:hover{
+    background: #cbcbcc;
+}
+.input_hover:focus{
+    background: #cbcbcc;
+}
+.reg__alfa{
+    font-family: 'SegoePro-Bold';
+    color: rgb(253, 253, 253);
+    height: 70px;
+    background: rgba(150, 168, 228, 0.98);
+    border: 3px solid rgb(97, 116, 168);
+}
+.reg__alfa:hover{
+    background: rgba(36, 51, 99, 0.98);
+    border: 3px solid rgb(252, 252, 253);
+    
+}
+.reg__button{
+    font-family: 'SegoePro-Bold';
+    color: white;
+    font-size: 25px;
+    margin: 0 auto;
+}
+.reg__a{
+    font-family: 'SegoePro-Bold';
+    text-decoration: none;
+    font-size: 27px;
+    margin: 0 auto;
+    padding: 3px;
+    color: rgb(38, 48, 189);
+    border: 3px solid transparent;
+    
+    border-radius: 30%;
+    
+
+}
+.reg__a:hover{
+    border: 5px solid white;
+    color: #484849;
+}
+.reg__a1{
+    text-decoration: none;
+}
+#loginPasswordError{
+    margin-top: 20px;
+}
+.error{
+    display: none;
+}
+.error.visible{
+    color: red;
+    font-size: 20px;
+    display: block;
+}

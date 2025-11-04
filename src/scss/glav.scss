@@ -1,0 +1,61 @@
+@font-face {
+    font-family: 'SegoePro-Bold';
+    src: url(../../assets/fonts/SegoePro-Bold.ttf);
+}
+
+
+header{
+    height: 90px;
+    background: linear-gradient(to right, rgb(16, 0, 159), rgb(108, 108, 244));
+    nav{
+        display: flex;
+        justify-content: space-between;
+        section.logo{
+            display: flex;
+            
+            img{
+                height: 50px;
+                width: 50px;
+                margin-top: 15px;
+                margin-left: 40px;
+                border-radius: 50%;
+            }
+            .nameCompany{
+                margin-top: 20px;
+                margin-left: 20px;
+                font-size: 30px;
+                font-family: 'SegoePro-Bold';
+                color: rgb(250, 238, 238);
+
+            }
+        }
+        section.profil{
+                display: flex;
+                margin-right: 40px;
+                button{
+                    margin-top: 20px;
+                    margin-right: 40px;
+                    height: 55px;
+                    width: 350px;
+                    font-family: 'SegoePro-Bold';
+                    font-size: 26px;
+                    color: rgb(234, 234, 234);
+                    background: rgba(13, 43, 142, 0.98);
+                    border: 3px solid rgb(97, 116, 168);
+                    border-radius: 12px;
+                }
+                button:hover {
+                    background: rgba(36, 51, 99, 0.98);
+                    border: 3px solid rgb(252, 252, 253);
+                }
+                img.avatar{
+                    margin-top: 20px;
+                    height: 50px;
+                    width: 50px;
+                    border-radius: 50%;
+                }
+                
+            
+        }
+    }
+}

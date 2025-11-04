@@ -1,0 +1,437 @@
+$color-primary-1: rgb(20, 24, 90); // спокойный тёмно-синий
+$color-primary-2: rgb(108, 108, 244); // softer blue
+$color-accent: rgb(100, 191, 180); // мягкий акцент (cyan/teal)
+$color-bg-left: rgb(245, 247, 250); // sage (оставил как мягкий зелёный)
+$text-color: rgb(52, 58, 64);
+$muted-border: rgba(0, 0, 0, 0.08);
+
+
+@font-face {
+    font-family: 'SegoePro-Bold';
+    src: url(../../assets/fonts/SegoePro-Bold.ttf);
+
+}
+
+html,
+body {
+    height: 100%;
+    margin: 0;
+    font-family: 'SegoePro-Bold', system-ui, sans-serif;
+    color: $text-color;
+    background: #fff;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    height: 90px;
+    background: #0D3B66;
+    border-bottom: 1px solid $muted-border;
+
+    nav {
+        max-width: 1200px;
+        margin: 0 auto;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        height: 100%;
+
+        .logo {
+            display: flex;
+            align-items: center;
+
+            img {
+                height: 48px;
+                width: 48px;
+                border-radius: 50%;
+                margin-right: 16px;
+                object-fit: cover;
+
+            }
+
+            .nameCompany {
+                font-size: 22px;
+                color: rgb(250, 238, 238);
+
+            }
+        }
+
+        section.profil {
+            display: flex;
+            align-items: center;
+
+            button {
+
+                height: 55px;
+                padding: 10px 20px 10px 20px;
+
+                font-size: 26px;
+                color: rgb(245, 245, 245);
+                background: #EE6C4D;
+                border: 3px solid rgb(237, 253, 255);
+                border-radius: 10px;
+                cursor: pointer;
+                transition: 0.2s ease;
+            }
+
+            button:hover {
+                background: rgba(36, 51, 99, 0.98);
+                border: 3px solid rgb(252, 252, 253);
+            }
+
+            button:active {
+                background: rgba(20, 28, 54, 0.98);
+                border: 3px solid rgb(252, 252, 253);
+            }
+
+            img.avatar {
+                margin-left: 12px;
+                height: 44px;
+                width: 44px;
+                border-radius: 50%;
+                object-fit: cover;
+            }
+
+
+        }
+    }
+}
+
+main {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    /* чтобы по высоте всё ровно */
+    width: 100%;
+    height: calc(100vh - 90px);
+    /* пример: если сверху есть header */
+    box-sizing: border-box;
+
+    section.left {
+        width: 15%;
+        padding: 20px;
+        border-radius: 12px;
+        box-shadow: 0 6px 18px rgba(0, 0, 0, 0.04);
+        background: #c0dcf8;
+
+        h1 {
+
+            margin-bottom: 16px;
+            color: rgb(52, 58, 64);
+            font-size: 1.8rem;
+            border-bottom: 2px solid rgba(0, 0, 0, 0.05);
+            padding-bottom: 8px;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+
+            li {
+                font-size: 1rem;
+                padding: 8px 0;
+                border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+                color: rgb(60, 70, 80);
+            }
+
+        }
+
+    }
+
+    section.center {
+
+        width: 70%;
+        background-size: cover;
+        background-position: center;
+        border: 2px solid #ccc;
+
+        img.avater {
+            margin-left: 400px;
+            margin-top: 200px;
+
+            height: 300px;
+            width: 300px;
+            border-radius: 50%;
+            transition: 0.2s ease;
+        }
+
+        img.avater:hover {
+            transform: scale(1.1);
+        }
+
+        button {
+            height: 55px;
+            padding: 10px 20px 10px 20px;
+
+            font-size: 26px;
+            color: rgb(245, 245, 245);
+            background: #EE6C4D;
+            border: 3px solid rgb(237, 253, 255);
+            border-radius: 10px;
+            cursor: pointer;
+            transition: 0.2s ease;
+        }
+
+        button:hover {
+            background: rgba(36, 51, 99, 0.98);
+            border: 3px solid rgb(252, 252, 253);
+        }
+
+        button:active {
+            background: rgba(20, 28, 54, 0.98);
+            border: 3px solid rgb(252, 252, 253);
+        }
+    }
+
+    section.right {
+        width: 15%;
+        padding: 20px;
+        border-radius: 12px;
+        box-shadow: 0 6px 18px rgba(0, 0, 0, 0.04);
+        background: #c0dcf8;
+
+        .balance {
+            margin-bottom: 16px;
+            color: rgb(52, 58, 64);
+            font-size: 1.8rem;
+            border-bottom: 2px solid rgba(0, 0, 0, 0.05);
+            padding-bottom: 8px;
+
+            .balance_summ {
+                margin-left: 15px;
+            }
+        }
+
+        button {
+            height: 55px;
+            padding: 10px 20px 10px 20px;
+
+            font-size: 26px;
+            color: rgb(245, 245, 245);
+            background: #EE6C4D;
+            border: 3px solid rgb(237, 253, 255);
+            border-radius: 10px;
+            cursor: pointer;
+            transition: 0.2s ease;
+        }
+
+        button:hover {
+            background: rgba(36, 51, 99, 0.98);
+            border: 3px solid rgb(252, 252, 253);
+        }
+
+        button:active {
+            background: rgba(14, 19, 37, 0.98);
+            border: 3px solid rgb(252, 252, 253);
+        }
+    }
+
+
+}
+
+footer {
+
+    background: #0D3B66;
+    border: solid 2px white;
+    height: 120px;
+
+    ul {
+        display: flex;
+        list-style: none;
+        justify-content: space-between;
+        width: 55%;
+        margin: 0 auto;
+        margin-top: 30px;
+
+
+        li {
+            color: white;
+            border-bottom: 2px solid white;
+            padding-bottom: 4px;
+        }
+    }
+}
+
+.overlay {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 10;
+
+
+    .modal {
+        display: flex;
+        flex-direction: column;
+
+        position: relative;
+        text-align: center;
+        max-width: 560px;
+        border: 5px solid rgba(#356ac3, 0.3);
+        background: rgb(114, 185, 212);
+        border-radius: 10px;
+        box-shadow: 15px 15px 15px rgba(0, 0, 0, 0.3);
+        padding: 20px 30px;
+        transform: scale(0.8);
+        opacity: 0;
+
+        transition: all 0.5s ease;
+
+
+
+        .close-btn {
+            position: absolute;
+            font-size: 30px;
+            cursor: pointer;
+            transition: 0.2s ease;
+            right: 15px;
+            top: 10px;
+        }
+
+        .close-btn:hover {
+            transform: scale(1.2);
+        }
+
+        .bank-card {
+
+            border-radius: 10px;
+            width: 400px;
+            height: 50px;
+            margin-top: 30px;
+            font-size: 20px;
+            padding-left: 30px;
+            box-shadow: 0 5px 0 #356ac3;
+            transition: transform 0.1s ease, box-shadow 0.1s ease;
+        }
+
+
+        .bank-card:hover {
+            background: rgb(238, 238, 238);
+            transform: translateY(-2px);
+        }
+
+        .bank-card:focus {
+            background: rgb(207, 207, 207);
+            box-shadow: 0 2px 0 #356ac3;
+            transform: translateY(3px);
+            outline: none;
+
+
+        }
+
+        .data-card-global {
+            width: 430px;
+            margin-top: 30px;
+            display: flex;
+            justify-content: space-between;
+
+            .cvv {
+                height: 35px;
+                border-radius: 10px;
+                margin-left: 10px;
+                padding-left: 5px;
+                box-shadow: 0 5px 0 #356ac3;
+                transition: transform 0.1s ease, box-shadow 0.1s ease;
+            }
+
+            .cvv:hover {
+                background: rgb(238, 238, 238);
+                transform: translateY(-2px);
+            }
+
+            .cvv:focus {
+                background: rgb(207, 207, 207);
+                box-shadow: 0 2px 0 #356ac3;
+                transform: translateY(3px);
+                outline: none;
+
+            }
+
+            .data-card {
+                height: 35px;
+                border-radius: 10px;
+                margin-right: 10px;
+                padding-left: 5px;
+                box-shadow: 0 5px 0 #356ac3;
+                transition: transform 0.1s ease, box-shadow 0.1s ease;
+            }
+
+            .data-card:hover {
+                background: rgb(238, 238, 238);
+                transform: translateY(-2px);
+            }
+
+            .data-card:focus {
+                background: rgb(207, 207, 207);
+                box-shadow: 0 2px 0 #356ac3;
+                transform: translateY(3px);
+                outline: none;
+                outline: none;
+            }
+
+        }
+
+        .summ-card {
+            border-radius: 10px;
+            width: 400px;
+            height: 50px;
+            margin-top: 30px;
+            font-size: 20px;
+            padding-left: 30px;
+            box-shadow: 0 5px 0 #356ac3;
+            transition: transform 0.1s ease, box-shadow 0.1s ease;
+        }
+
+        .summ-card:hover {
+            background: rgb(238, 238, 238);
+            transform: translateY(-2px);
+        }
+
+        .summ-card:focus {
+            background: rgb(207, 207, 207);
+            box-shadow: 0 2px 0 #356ac3;
+            transform: translateY(3px);
+            outline: none;
+        }
+
+        button {
+            margin-top: 30px;
+            padding: 10px;
+            font-size: 20px;
+            width: 300px;
+            border-radius: 15px;
+            margin: 30px auto;
+            cursor: pointer;
+            transition: transform 0.1s ease, box-shadow 0.1s ease;
+            box-shadow: 0 5px 0 #356ac3;
+
+        }
+
+        button:hover {
+            transform: translateY(-2px);
+            /* чуть приподнимаем при наведении */
+        }
+
+        button:active {
+            transform: translateY(3px);
+            /* визуально опускаем кнопку */
+            box-shadow: 0 2px 0 #356ac3;
+            /* тень уменьшаем */
+        }
+    }
+
+    .modal.active {
+        opacity: 1;
+        transform: scale(1);
+    }
+}

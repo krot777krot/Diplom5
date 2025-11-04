@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'"
+    />
+    <meta
+      http-equiv="X-Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'"
+    />
+    <title>Hello from Electron renderer!</title>
+    <link rel="stylesheet" href="../styles/style.css">
+  </head>
+  <body>
+    <div class="container">
+        <img class="container__fon" src="../../assets/img/fon.jpg" alt="">
+        <div class="reg">
+          <div class="reg__title">Добро пожаловать</div>
+          <div class="reg__input">
+            <input placeholder="email" class="reg__place1 reg__place input_hover">
+            <input placeholder="password" class="reg__place2 reg__place input_hover">
+            <div id="loginPasswordError" class="error">неверный логин или пароль пароль</div>
+          </div>
+          <div class="reg__a1" href="glav.html"><button class="reg__alfa reg__place">  Войти </button></div>
+          <div class="reg__button">Можешь зарегистрироваться</div>
+          <a class="reg__a" href="index.html">назад</a>
+        </div>
+    </div>
+    <script src="../js/vhod.js"></script>
+  </body>
+</html>
